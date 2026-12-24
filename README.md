@@ -116,7 +116,7 @@ gantt
     Web Development (NAVTTC)   :a3, 2025-03, 2025-06
     Advanced Python (Udemy)     :a4, 2025-09, 2026-01
     AI-Python (dgSkills)         :a5, 2026-02, 2026-08
-    Flutter-App Development      :active, a6 2026-09, 2027-01
+    Flutter-App Development      :active, a6, 2026-09, 2027-01
 
     section Internships
     JavaScript Intern — SAIF SOFTY TECH :a6, 2025-07, 2025-09
